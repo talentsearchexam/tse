@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Admit Card - Talent Search Exam</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Talent Search Exam</h1>
+            <p>Download Admit Card</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Register</a></li>
+                <li><a href="download.html" class="active">Download Admit Card</a></li>
+                <li><a href="admin.html">Admin Panel</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="form-container">
+                <h2>Download Your Admit Card</h2>
+                <p>Enter your registration number to download your admit card.</p>
+                
+                <form id="downloadForm">
+                    <div class="form-group">
+                        <label for="regNumber">Registration Number *</label>
+                        <input type="text" id="regNumber" name="regNumber" placeholder="Enter your registration number" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Download Admit Card</button>
+                </form>
+
+                <div id="downloadMessage" class="message" style="display: none;"></div>
+                <div id="loadingDownload" class="loading-message" style="display: none;">
+                    <p>Searching for your admit card...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="download.js"></script>
+</body>
+</html>

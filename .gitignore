@@ -1,0 +1,12 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+.vscode/
+*.swp
+*.swo
+
+# Ignore temporary files
+*.tmp
+*.temp

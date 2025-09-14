@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Talent Search Exam</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Talent Search Exam</h1>
+            <p>Admin Panel</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Register</a></li>
+                <li><a href="download.html">Download Admit Card</a></li>
+                <li><a href="admin.html" class="active">Admin Panel</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="admin-container">
+                <div class="admin-section">
+                    <h2>Upload Admit Cards</h2>
+                    <p>Upload admit card PDFs and associate them with registration numbers.</p>
+                    
+                    <form id="uploadForm" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <label for="adminRegNumber">Registration Number *</label>
+                            <input type="text" id="adminRegNumber" name="adminRegNumber" placeholder="Enter registration number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="admitCardFile">Admit Card PDF *</label>
+                            <input type="file" id="admitCardFile" name="admitCardFile" accept=".pdf" required>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Upload Admit Card</button>
+                    </form>
+
+                    <div id="uploadMessage" class="message" style="display: none;"></div>
+                    <div id="loadingUpload" class="loading-message" style="display: none;">
+                        <p>Uploading admit card...</p>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h2>View Registrations</h2>
+                    <button id="loadRegistrations" class="submit-btn">Load All Registrations</button>
+                    
+                    <div id="registrationsTable" style="display: none;">
+                        <table id="studentsTable">
+                            <thead>
+                                <tr>
+                                    <th>Reg. No.</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Class</th>
+                                    <th>Admit Card</th>
+                                </tr>
+                            </thead>
+                            <tbody id="studentsTableBody">
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="loadingRegistrations" class="loading-message" style="display: none;">
+                        <p>Loading registrations...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
